@@ -1,0 +1,594 @@
+@import url('./global.css');
+
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 0px;
+}
+.nav-header ul{
+    display: flex;
+    gap: 30px;    
+    list-style: none;
+}
+
+.nav-header ul li a{
+    color: var(--color-secondary-dark);
+    text-decoration: none;
+    font-family: var(--font-body);    
+}
+
+.btn-header{
+    background-color: var(--color-primary-orange);
+    padding: 12px 30px;
+    border-radius: 15px 3px;
+    color: var(--color-secondary-white);
+    text-decoration: none;
+    font-family: var(--font-title);
+    font-size: var(--font-button-size);    
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:80px;
+    padding: 60px 0px;
+}
+
+.content-main{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+h1{
+    font-size: var(--font-headline-h1-size);
+    font-family: var(--font-title);
+    width: 562px;
+}
+
+.highlighted-word{
+    color: var(--color-primary-orange);
+}
+
+.content-main p{
+    font-size: var(--font-body-size);
+    color: var(--color-secondary-l-gray);
+    font-family: var(--font-body);
+    width: 544px;
+    line-height: 30px;
+}
+
+.container-btn-main{
+    display: flex;
+    gap: 20px;
+}
+
+.section-differences{
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    gap: 40px;   
+    background-color:var(--color-primary-orange-10);
+    padding: 60px;
+}
+
+.differences-cards-container{
+    display: flex;
+    gap: 70px;
+}
+
+.differences-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    border: 1px solid var(--color-secondary-l-gray);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.differences-card h3{
+    font-family: var(--font-title);
+    font-size: var(--font-headline-h3-size);
+    width: 181px;
+}
+
+.differences-card p{
+    width: 227px;
+    font-family: var(--font-body);   
+    color: var(--color-secondary-l-gray); 
+    line-height: 30px;
+}
+
+.section-chef{
+    display: flex;
+    justify-content: center;   
+    align-items: center;
+    gap: 60px;
+    padding: 60px 0px;
+}
+
+.content-chef{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.content-chef h2{
+    width: 433px;
+    line-height: 60px;    
+}
+
+.content-chef p{
+    font-family: var(--font-body);
+    color: var(--color-secondary-l-gray);
+    width: 503px;
+    line-height: 30px;    
+}
+
+.section-featured-dishes{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;    
+    background-color: var(--color-primary-orange-10);
+    padding: 60px 0px;
+}
+
+.container-cards-dishes{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding-top: 101px;
+}
+
+.card-dishes{
+    display: flex;       
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    width: 300px;
+    background-color: var(--color-secondary-white);
+    border: 1px solid #D3D3D3;
+    border-radius: 20px 5px;   
+    text-align: center; 
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.09);
+    padding: 123px 15px 48px 15px;
+    position: relative;
+}
+
+.card-dishes img{
+    position: absolute;   
+    top: -101px;
+}
+
+.card-dishes h3{
+    font-size: var(--font-headline-h3-size);
+    font-family: var(--font-title);
+    width: 174px;
+}
+
+.card-dishes p{
+    font-family: var(--font-body);
+    line-height: 30px;
+    color: var(--color-secondary-l-gray);
+    width: 271px;
+}
+
+.section-our-environments{
+    display: flex;
+    flex-direction: column;    
+    align-items: center;
+    gap: 25px;
+    padding: 60px; 
+}
+
+.container-environments{
+    display: flex;  
+    gap: 20px;
+}
+
+.container-environments-left{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.container-environments-left div{
+    display: flex;
+    gap: 29px;
+}
+
+.section-our-reviews{
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    padding: 60px 0px;  
+    gap: 25px; 
+    background-color: var(--color-primary-orange-10);
+}
+
+.container-reviews{    
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.card-reviews{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: var(--color-secondary-white);
+    border-radius: 40px 8px;
+    padding: 25px 20px; 
+    box-shadow: 0px 0px 6px 0px rgba(0, 0, 0, 0.25);  
+}
+
+.client-review{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.client-name{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;    
+}
+
+.client-name{
+    font-family: var(--font-title);
+    font-size: var(--font-headline-h4-size);
+}
+
+.card-reviews p{
+    font-family: var(--font-body);
+    width: 358px;
+    color: var(--color-secondary-dark);
+}
+
+.section-reservation{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    padding: 60px 0px;
+}
+
+.container-reservation{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.box-input{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.box-input label{
+    font-family: var(--font-body);
+}
+
+.box-input input{
+    border: 1px solid #5C6574;
+    height: 35px;
+    width: 450px;
+    border-radius: 5px;
+}
+
+.container-box-input{
+    display: flex;
+    gap: 10px;
+}
+
+.container-box-input input{
+    width: 220px;
+}
+
+textarea{
+    border: 1px solid #5C6574;
+    height: 100px;
+    width: 450px;
+    border-radius: 5px;
+}
+
+form button{
+    align-self: flex-start;
+    cursor: pointer;
+}
+
+.section-maps{
+    display: flex;  
+    background-color: var(--color-primary-orange-10);
+    padding: 60px 0px;
+    display: flex;justify-content: center;
+}
+
+.section-maps iframe{
+    width: 90%;
+    height: 60vh;    
+}
+
+footer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px 0px;   
+}
+
+.footer-copyright{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.copyright{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-family: var(--font-body);
+    font-size: var(--font-body-size);
+}
+
+.footer-socials{
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 7px;
+    background-color: var(--color-secondary-l-gray);
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.social-icons:hover{
+    background-color: var(--color-primary-orange);
+    transform: translateY(-10px);
+}
+
+.container-footer-navigation{
+    display: flex;
+    gap: 80px;
+}
+
+.footer-navigation{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-navigation h2{
+    font-family: var(--font-title);
+    font-size: var(--font-headline-h3-size);
+}
+
+.footer-navigation ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style: none;
+}
+
+.footer-navigation ul li a{
+    text-decoration: none;
+    color: var(--color-secondary-dark);
+    font-family: var(--font-body);
+}
+
+/* 1024px --> Notebook */
+/* 780 -> Tablet */
+/* 480px -> Celular */
+
+@media(max-width: 1024px){
+
+    main{
+        gap: 20px;
+    }
+
+   main h1{
+    font-size: var(--font-headline-h2-size);
+    width:480px;
+   }
+
+  .content-main p{
+    width: 480px;    
+   }
+
+   main img{
+    width: 400px;
+   }
+
+   .container-illustration-main{
+    display: flex;
+    justify-content: center;
+   }
+
+   .differences-cards-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+   }
+
+   .section-chef{
+    gap: 30px;    
+   }
+
+   .section-chef img{
+    width: 450px;
+   }
+
+   .container-cards-dishes{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 120px;
+   }
+
+   .container-environments{
+    flex-direction: column;
+   }
+
+   .container-reviews{
+    grid-template-columns: 1fr 1fr;
+   }
+
+   .container-reservation img{
+    display: none;
+   }
+
+   .container-footer-navigation{
+    gap: 35px;
+   }
+
+}
+
+/* 884 -> tablet alteramos de 780 para 884 devido um aparelho galax */
+
+@media(max-width: 884px){   
+
+   main h1{
+    font-size: 44px;
+    width:450px;
+   }
+
+  .content-main p{
+    width: 450px;    
+   }
+
+   main img{
+    width: 380px;
+   }
+
+   .container-illustration-main{
+    display: flex;
+    justify-content: center;
+   }
+
+   .differences-cards-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+   }
+
+   .section-chef{
+    gap: 30px;    
+   }
+
+    .section-chef h2{
+    width: 380px;
+   } 
+
+   .section-chef img{
+    display: flex;
+    justify-content: center;
+    width: 380px;
+   } 
+
+   .content-chef p{
+    width: 400px;
+    line-height: 21px;
+   }
+
+   .container-cards-dishes{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 120px;
+   }
+
+   .container-environments{
+    flex-direction: column;
+   }
+
+   .container-reviews{
+    grid-template-columns: 1fr 1fr;
+   }
+
+   .container-reservation img{
+    display: none;
+   }
+
+   .container-footer-navigation{
+    gap: 35px;
+   }   
+
+   /* 480 --> Celular*/
+
+   @media(max-width: 480px){     
+
+   main img{
+    width: 200px;
+   }
+
+    .content-main h2{
+    width: 120px; 
+    height: 100px;   
+   }
+
+   .content-main p{
+    width: 250px;    
+   }
+
+   .container-illustration-main{
+    display: flex;
+    justify-content: center;
+   }
+
+   .differences-cards-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+   }
+
+   .section-chef{
+    gap: 30px;    
+   }
+
+    .section-chef h2{
+    width: 380px;
+   } 
+
+   .section-chef img{
+    display: flex;
+    justify-content: center;
+    width: 380px;
+   } 
+
+   .content-chef p{
+    width: 400px;
+    line-height: 21px;
+   }
+
+   .container-cards-dishes{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 120px;
+   }
+
+   .container-environments{
+    flex-direction: column;
+   }
+
+   .container-reviews{
+    grid-template-columns: 1fr 1fr;
+   }
+
+   .container-reservation img{
+    display: none;
+   }
+
+   .container-footer-navigation{
+    gap: 35px;
+   }   
+}
